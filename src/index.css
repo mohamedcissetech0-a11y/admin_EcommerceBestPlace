@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root, [data-theme="light"] { --bg:#f3f5f9; --surface:#fff; --text:#172033; --muted:#5d687c; --line:#dde2ec; --accent:#3451d1; --on-accent:#fff; }
+[data-theme="dark"] { --bg:#10172a; --surface:#19223a; --text:#e8ecf6; --muted:#9aa6c0; --line:#2c3756; --accent:#8fa4ff; --on-accent:#10172a; }
+[data-theme="forest"] { --bg:#edf3ee; --surface:#fbfdfb; --text:#14291f; --muted:#52685b; --line:#d2e0d5; --accent:#176b45; --on-accent:#fff; }
+
+@theme inline {
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-text: var(--text);
+  --color-muted: var(--muted); --color-line: var(--line); --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+}
+body { @apply bg-bg text-text antialiased; }
