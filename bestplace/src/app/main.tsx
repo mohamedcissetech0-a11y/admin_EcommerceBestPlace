@@ -9,10 +9,15 @@ import '../index.css';
 const CatalogPage = lazy(() => import('../features/products/CatalogPage'));
 const CartPage = lazy(() => import('../features/cart/CartPage'));
 
+const ProductPage = lazy(() => import('../features/products/ProductPage'));
+const WishlistPage = lazy(() => import('../features/products/WishlistPage'));
+
 const router = createBrowserRouter([
   { element: <Layout />, children: [
     { path: '/', element: <CatalogPage /> },
     { path: '/panier', element: <CartPage /> },
+    { path: '/produits/:id', element: <ProductPage /> },
+    { path: '/favoris', element: <WishlistPage /> },
     { path: '*', element: <p>Page introuvable.</p> },
   ] },
 ]);
